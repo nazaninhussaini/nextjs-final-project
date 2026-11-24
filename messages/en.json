@@ -93,6 +93,26 @@
             }
         }
     },
+    "signup":{
+        "labels":{
+            "title" : "Sign Up New User",
+            "description" : "Sign up the platform using email and password",
+            "username": "User Name",
+            "email": "Email",
+            "first_name" : "First Name",
+            "last_name" : "Last Name",
+            "phone_number" : "phone Number",
+            "adderss" :"Address",
+            "password": "Password",
+            "signup_btn": "Sign Up",
+            "btn_disabled": "Please Wait...",
+            "signin_google" : "Sign In with ",
+            "signin_github" : "Sign In with ",
+            "account" :"Already have an account ?",
+            "google": "Google",
+            "github": "GitHub"
+        }
+    },
     "dashboard":{
         "header":{
             "title" :"Online Shopping"

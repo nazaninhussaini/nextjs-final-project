@@ -4,6 +4,7 @@ import LanguageChenger from './language-chenger'
 import { Button } from '../ui/button'
 import { LogIn } from 'lucide-react'
 import { useTranslations } from 'next-intl'
+import Link from 'next/link'
 
 function NavebarPage() {
   const t = useTranslations("navbar")
@@ -14,7 +15,11 @@ function NavebarPage() {
       <div className='flex items-center gap-3'>
         <DropdownMenuShowTheme/>
         <LanguageChenger/>
-        <Button variant="destructive" className="py-2 px-5">{t("btn_login")}<LogIn size={18}/></Button>
+        <Button variant="destructive" className="py-2 px-5">
+          <Link href="/signup">
+          {t("btn_login")}<LogIn size={18}/>
+          </Link>
+          </Button>
       </div>
     </div>
   )

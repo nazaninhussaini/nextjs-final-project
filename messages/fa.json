@@ -92,6 +92,25 @@
            }
        }
     },
+   "signup":{
+        "labels":{
+            "title" : "ثبت نام کاربر جدید",
+            "description" : "عضویت در ویبسایت ما توسط ایمیل و رمز عبور",
+            "username": "نام کاربر",
+            "email": "ایمیل",
+            "password": "رمز عبور",
+            "first_name" : "نام کامل",
+            "last_name" : "تخلص",
+            "phone_number" : "شماره نلفن",
+            "adderss" :"آدرس",
+            "signup_btn": "ثبت نام",
+            "btn_disabled": "منتظر باشید...",
+             "signin_google" : " ورورد با حساب",
+            "signin_github" : "  رورود با حساب",
+            "account" :"آیا حساب قبلی دارید؟",
+            "google": "گوگل",
+            "github": "گیت هاب"
+    },
 
  "dashboard":{
         "header":{
@@ -191,4 +210,5 @@
             }
         }
     }
+}
 }
