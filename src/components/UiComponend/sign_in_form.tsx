@@ -23,11 +23,10 @@ function LoginForm() {
                         <Input type={showPssword ? "text" : "password"} id='password' />
                     </div>
 
-                    {/* <div className={`absolute top-7 ${locale == "en" ? "right-2" :" left-2"}`}>{showPssword ? <Eye size={18} onClick={()=> setShowPassword (!showPssword)}/> : <EyeOff size={18} onClick={()=> setShowPassword(!showPssword)}/>}</div> */}
                     </div>
                     <div className='flex w-full justify-between items-center'>
                         <div className='flex gap-1.5 text-xs'><Checkbox onClick={()=> setShowPassword(!showPssword)}/> Show Passowrd</div>
-                        <div defaultValue={passwordLength}></div>
+                        <div></div>
                     </div>
                     <Button type='submit'>Sign in </Button>
                 </form>

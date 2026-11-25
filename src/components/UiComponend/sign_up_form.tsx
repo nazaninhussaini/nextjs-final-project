@@ -56,7 +56,7 @@ function SignUpForm() {
                             <p className='text-sm text-red-500'>{data.errors.password[0]}</p>
                         )}
                     </div>
-                    {/* <div className={`absolute top-7 ${locale == "en" ? "right-2" :" left-2"}`}>{show ? <Eye size={18} onClick={()=> setShow (!show)}/> : <EyeOff size={18} onClick={()=> setShow(!show)}/>}</div> */}
+                    <div className={`absolute top-7 ${locale == "en" ? "right-2" :" left-2"}`}>{show ? <Eye size={18} onClick={()=> setShow (!show)}/> : <EyeOff size={18} onClick={()=> setShow(!show)}/>}</div>
                     </div>
                     <Button disabled= {isPending} type='submit' className="mt-auto">Create Acount</Button>
 
