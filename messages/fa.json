@@ -93,6 +93,15 @@
        }
     },
    "signup":{
+        "placeholder":{
+            "username" : "نام کاربر",
+            "first_name" : "نام کامل",
+            "last_name" : "تخلص",
+            "phone_number" :"شماره نلفن",
+            "email" :"ایمیل",
+            "address" :"آدرس",
+            "password": "رمز عبور"
+        },
         "labels":{
             "title" : "ثبت نام کاربر جدید",
             "description" : "عضویت در ویبسایت ما توسط ایمیل و رمز عبور",

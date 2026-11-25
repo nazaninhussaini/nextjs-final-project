@@ -94,6 +94,16 @@
         }
     },
     "signup":{
+        "placeholder":{
+            "username" : "User Name",
+            "first_name" : "First Name",
+            "last_name" : "Last Name",
+            "phone_number" :"phone Number",
+            "email" :"Email",
+            "address" :"Address",
+            "password": "Password"
+        },
+
         "labels":{
             "title" : "Sign Up New User",
             "description" : "Sign up the platform using email and password",
