@@ -1,6 +1,9 @@
 "use server";
-import z, { any } from "zod"
+import { z } from "zod"
+
+import { redirect } from "next/navigation";
 import { createClient } from "../supbase/server";
+
 
 
  const RegisterSchema = z.object({
@@ -20,15 +23,32 @@ export async function userRegister(_prevState: any, formData : FormData) {
             state : false,
             message :"validation error",
             errors: userInfo.error.flatten().fieldErrors,
-        }
+        };
     }
     
     else{
        const supabase = await createClient();
-       const data = (await supabase).auth.signUp({
-        email:userInfo.data.email,password: userInfo.data.password},)
-    
+       const {data, error} = await supabase.auth.signUp({
+        email:userInfo.data.email,
+        password: userInfo.data.password,
+        options:{
+            data:{
+                username : userInfo.data.username,
+            }
+        }
+    }); 
+      
+    if(error){
+        return{
+            state: false,
+            message : error.message
+        }
     }
+    if(!error){
+        redirect("signup/confirm_email")
+    }
+    }
+    
 
   
     return{
