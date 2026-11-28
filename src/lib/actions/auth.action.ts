@@ -2,7 +2,11 @@
 import { z } from "zod"
 
 import { redirect } from "next/navigation";
-import { createClient } from "../supbase/server";
+// import { createClient } from "@supabase/supabase-js";
+import { createClient } from "../utils/supabase/client";
+// import { createClient } from "../utils/supabase/server";
+// import { createClient } from "../supbase/client";
+// import { createClient } from "../supbase/server";
 
 
 

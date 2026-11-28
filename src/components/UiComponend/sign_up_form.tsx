@@ -6,12 +6,12 @@ import { Button } from '../ui/button'
 import { useLocale, useTranslations } from 'next-intl'
 import { Eye, EyeOff } from 'lucide-react'
 import { userRegister } from '@/lib/actions/auth.action'
-import { createClient } from '@/lib/supbase/client'
+
 
 function SignUpForm() {
     const [show, setShow] = useState(false);
     const t = useTranslations("signup");
-    const supabse =  createClient();
+    
     const [data,action, isPending] = useActionState(userRegister,{
         
         state : false,
