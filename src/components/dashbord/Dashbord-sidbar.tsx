@@ -7,7 +7,7 @@ import { useTranslations } from 'next-intl'
 import { getTranslations } from 'next-intl/server'
 import Link from 'next/link'
 
-async function DashbordSideBar() {
+async function DashbordSideBar({user} : {user: any}) {
   const t = await getTranslations("dashboard.sidbar")
   const cookiesInfo = await cookies();
   const locale = cookiesInfo.get("locale")?.value || "fa";
@@ -139,8 +139,8 @@ async function DashbordSideBar() {
                     <div className='flex gap-1.5 items-center'>
                     <User size={24}/>
                     <div className='flex flex-col'>
-                        <span className='text-sm font-semibold'>Nazanin Hussaini</span>
-                        <span className='text-xs hover:underline hover:text-amber-600 font-extralight'>nazaninhussaini@gmail.com</span>
+                        <span className='text-sm font-semibold'></span>
+                        <span className='text-xs hover:underline hover:text-amber-600 font-extralight'></span>
                     </div>
                     </div>
                     <div>

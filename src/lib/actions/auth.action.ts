@@ -1,12 +1,8 @@
 // "use server";
-import { z } from "zod"
+import { email, z } from "zod"
 
 import { redirect } from "next/navigation";
-// import { createClient } from "@supabase/supabase-js";
-import { createClient } from "../utils/supabase/client";
-// import { createClient } from "../utils/supabase/server";
-// import { createClient } from "../supbase/client";
-// import { createClient } from "../supbase/server";
+import { createClient } from "../utils/supabase/server";
 
 
 
@@ -60,4 +56,44 @@ export async function userRegister(_prevState: any, formData : FormData) {
         state: false,
         message: ""
     }
+}
+ 
+
+const usersignInSchema = z.object({
+    email : z.string().min(10,"The email must be at latest 10 chars"),
+    password : z.string().min(8,"The password must be at latest 8 chars"),
+})
+
+export async function SignInUser(_prevState: any, formData:FormData) {
+    const info = usersignInSchema.safeParse({
+        email : formData.get("email"),
+        password: formData.get("password")
+    })
+    if(!info.success){
+        return{
+            state: false,
+            message: "validation error",
+            error : info.error.flatten().fieldErrors
+        }
+    }
+    const supabase = await createClient();
+    const {data, error} = await supabase.auth.signInWithPassword({
+        email:info.data.email,
+        password:info.data.password
+    });
+    if(error){
+        return{
+            state :false,
+            message :error.message
+        }
+    }
+    else{
+        redirect("/dashbord")
+    }
+
+    return{ 
+        state : true,
+        message: "vaildation seccess"
+    }
+    
 }

@@ -1,11 +1,20 @@
 import DashboardHeadar from '@/components/dashbord/dashboard-headar'
 import DashbordSideBar from '@/components/dashbord/Dashbord-sidbar'
+import { createClient } from '@/lib/utils/supabase/server'
+import { error } from 'console';
+import { redirect } from 'next/navigation';
 import React from 'react'
 
-function page() {
+async function page() {
+  const supabase = await createClient();
+  const user = supabase.auth.getUser();
+  const {data, error} = await supabase.auth.getClaims();
+  if(error || !data?.claims.sub){
+    redirect("/signin");
+  }
   return (
     <div> 
-      <DashbordSideBar/>
+      <DashbordSideBar user = {user} />
       <div className='w-full justify-between'>
         <DashboardHeadar/>
         <h1>this is the min dashbord</h1>
