@@ -61,7 +61,7 @@ function SignUpForm() {
                     </div>
                     {/* <div className={`absolute top-7 ${locale == "en" ? "right-2" :" left-2"}`}>{show ? <Eye size={18} onClick={()=> setShow (!show)}/> : <EyeOff size={18} onClick={()=> setShow(!show)}/>}</div> */}
                     </div>
-                    <Button disabled= {isPending} type='submit' className="mt-auto">Create Acount</Button>
+                    <Button disabled= {isPending} type='submit' className="mt-auto">{t("placeholder.create_acount")}</Button>
 
                 </form>
   )

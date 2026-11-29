@@ -1,16 +1,16 @@
+"use server";
 import React from 'react'
 import { Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupLabel, SidebarHeader, SidebarMenu, SidebarMenuButton, SidebarMenuItem } from '../ui/sidebar'
 import { Book, ChevronRight, Eye, Hourglass, House, LayoutDashboard, LogOut, Package, PackagePlus, PackagePlusIcon, PackageXIcon, ShoppingBag, ShoppingBasket, ShoppingCart, ShoppingCartPlus, Star, Timer, User, UserPlus, Users } from 'lucide-react'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '../ui/collapsible'
 import { cookies } from 'next/headers'
-import { useTranslations } from 'next-intl'
 import { getTranslations } from 'next-intl/server'
 import Link from 'next/link'
 
 async function DashbordSideBar({user} : {user: any}) {
-  const t = await getTranslations("dashboard.sidbar")
+   const t = await getTranslations("dashboard.sidbar")
   const cookiesInfo = await cookies();
-  const locale = cookiesInfo.get("locale")?.value || "fa";
+  const locale = cookiesInfo.get("locale")?.value || "en";
   return (
     <div>
       <Sidebar side={locale === "en"? "left": 'right'} className=' pt-8 pl-1.5 '>
@@ -138,10 +138,10 @@ async function DashbordSideBar({user} : {user: any}) {
                 <SidebarMenuItem className='flex gap-1 mb-10 justify-between items-center'>
                     <div className='flex gap-1.5 items-center'>
                     <User size={24}/>
-                    <div className='flex flex-col'>
-                        <span className='text-sm font-semibold'></span>
+                    {/* <div className='flex flex-col'>
+                        <span className='text-sm font-semibold'>{user.data.user.email}</span>
                         <span className='text-xs hover:underline hover:text-amber-600 font-extralight'></span>
-                    </div>
+                    </div> */}
                     </div>
                     <div>
                         <LogOut size={18}/>

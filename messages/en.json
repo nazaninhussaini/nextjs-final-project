@@ -101,7 +101,8 @@
             "phone_number" :"phone Number",
             "email" :"Email",
             "address" :"Address",
-            "password": "Password"
+            "password": "Password",
+            "create_acount": "Create Acount"
         },
 
         "labels":{

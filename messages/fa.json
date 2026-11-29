@@ -100,7 +100,8 @@
             "phone_number" :"شماره نلفن",
             "email" :"ایمیل",
             "address" :"آدرس",
-            "password": "رمز عبور"
+            "password": "رمز عبور",
+            "create_acount": "ایجاد حساب"
         },
         "labels":{
             "title" : "ثبت نام کاربر جدید",
