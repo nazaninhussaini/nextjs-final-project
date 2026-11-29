@@ -19,7 +19,7 @@ function SignUpForm() {
     })
    const locale =  useLocale();
   return (
-    <form action={action} className='w-full grid-cols-2 text-gray-600 items-center grid gap-3'>
+    <form action={action} className='w-full grid-cols-2  items-center grid gap-3'>
                     <div className='grid gap-2'>
                         <Label htmlFor = "username">{t("labels.username")}</Label>
                         <Input type='text' id='username' required name='username' placeholder={t("placeholder.username")} />

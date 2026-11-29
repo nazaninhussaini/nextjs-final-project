@@ -58,7 +58,7 @@ export async function userRegister(_prevState: any, formData : FormData) {
     }
 }
  
-
+// hive ce_flutter, hive ce
 const usersignInSchema = z.object({
     email : z.string().min(10,"The email must be at latest 10 chars"),
     password : z.string().min(8,"The password must be at latest 8 chars"),

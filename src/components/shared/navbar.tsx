@@ -15,8 +15,8 @@ function NavebarPage() {
       <div className='flex items-center gap-3'>
         <DropdownMenuShowTheme/>
         <LanguageChenger/>
-        <Button variant="destructive" className="py-2 px-5">
-          <Link href="/signup">
+        <Button variant="destructive" className="py-2 px-5 flex gap-1">
+          <Link href="/signup" className='flex gap-1'> 
           {t("btn_login")}<LogIn size={18}/>
           </Link>
           </Button>

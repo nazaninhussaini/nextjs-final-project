@@ -37,7 +37,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       dir={locale === "en" ? "ltr": "rtl"}
       className={`${locale === "en" ? inter.variable : vazirmtn.className} h-full antialiased`}
     >
-      <body className="min-h-full dark:bg-gray-800 bg-white flex flex-col">
+      <body className="min-h-full dark:bg-black/55 bg-white flex flex-col">
         {/* <NavebarPage/> */}
         <ThemeProvider attribute="class">
           <NextIntlClientProvider>
