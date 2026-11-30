@@ -139,8 +139,8 @@ async function DashbordSideBar({user} : {user: any}) {
                     <div className='flex gap-1.5 items-center'>
                     <User size={24}/>
                     {/* <div className='flex flex-col'>
-                        <span className='text-sm font-semibold'>{user.data.user.email}</span>
-                        <span className='text-xs hover:underline hover:text-amber-600 font-extralight'></span>
+                        <span className='text-sm font-semibold'>{user.data.user.user_metadata.username}</span>
+                        <span className='text-xs hover:underline hover:text-amber-600 font-extralight'>{user.data.user.email}</span>
                     </div> */}
                     </div>
                     <div>

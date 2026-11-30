@@ -10,7 +10,7 @@ async function page() {
   console.log(user.data.user?.user_metadata)
   const {data, error} = await supabase.auth.getClaims();
   if(error || !data?.claims.sub){
-    redirect("/signin");
+    redirect("/");
   }
   return (
     <div> 
